@@ -1,0 +1,44 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-06-24T17:54:07.960+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.sx.smarttodo.SmartTodoApplication    : Starting SmartTodoApplication v1.0.0 using Java 17.0.10 with PID 309244 (C:\Users\11\OneDrive\Desktop\SX\SXZY\smarttodo\backend\target\smarttodo-backend-1.0.0.jar started by 11 in C:\Users\11\OneDrive\Desktop\SX\SXZY)
+2026-06-24T17:54:07.966+08:00 DEBUG 309244 --- [smarttodo-backend] [           main] com.sx.smarttodo.SmartTodoApplication    : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-24T17:54:07.967+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.sx.smarttodo.SmartTodoApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-24T17:54:10.294+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-24T17:54:10.317+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-24T17:54:10.318+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-24T17:54:10.398+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-24T17:54:10.400+08:00  INFO 309244 --- [smarttodo-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2289 ms
+2026-06-24T17:54:10.516+08:00 DEBUG 309244 --- [smarttodo-backend] [           main] c.sx.smarttodo.security.JwtAuthFilter    : Filter 'jwtAuthFilter' configured for use
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:1 workerId:7
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.5 
+2026-06-24T17:54:10.838+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-24T17:54:11.029+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@46fb0c33
+2026-06-24T17:54:11.033+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-24T17:54:12.516+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6568f998, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@45d4421d, org.springframework.security.web.context.SecurityContextHolderFilter@7767bd4e, org.springframework.security.web.header.HeaderWriterFilter@68bd8ca7, org.springframework.web.filter.CorsFilter@782fd504, org.springframework.security.web.authentication.logout.LogoutFilter@40d96578, com.sx.smarttodo.security.JwtAuthFilter@5d342959, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@433ef204, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4dd2ef54, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1537c744, org.springframework.security.web.session.SessionManagementFilter@573aeab2, org.springframework.security.web.access.ExceptionTranslationFilter@65593327, org.springframework.security.web.access.intercept.AuthorizationFilter@21002393]
+2026-06-24T17:54:13.153+08:00  INFO 309244 --- [smarttodo-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-24T17:54:13.171+08:00  INFO 309244 --- [smarttodo-backend] [           main] com.sx.smarttodo.SmartTodoApplication    : Started SmartTodoApplication in 6.008 seconds (process running for 7.017)
+==============================================
+  SmartTodo 智能待办事项管理系统 启动成功
+  接口地址: http://localhost:8080
+==============================================
+2026-06-24T17:54:30.523+08:00  INFO 309244 --- [smarttodo-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-24T17:54:30.524+08:00  INFO 309244 --- [smarttodo-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-24T17:54:30.526+08:00  INFO 309244 --- [smarttodo-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@ba1db87] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@558090935 wrapping org.sqlite.jdbc4.JDBC4Connection@46fb0c33] will not be managed by Spring
+==>  Preparing: SELECT id,username,password,email,role,created_at,updated_at FROM user WHERE deleted=0 AND (username = ?)
+==> Parameters: ping(String)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@ba1db87]
